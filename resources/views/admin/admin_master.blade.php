@@ -19,7 +19,7 @@
 
   </head>
 
-<body class="hold-transition dark-skin rtl sidebar-mini theme-primary fixed">
+<body class="hold-transition light-skin rtl sidebar-mini theme-primary fixed">
 
 <div class="wrapper">
 
