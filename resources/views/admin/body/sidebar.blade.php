@@ -34,8 +34,8 @@
             </span>
           </a>
           <ul class="treeview-menu">
-            <li><a href="{{ route('dashboard.users.index') }}"><i class="ti-more"></i>عرض المستخدم</a></li>
-            <li><a href="{{ route('dashboard.users.create') }}"><i class="ti-more"></i>اضافة المستخدم</a></li>
+            <li><a href="{{ route('dashboard.users.index') }}"><i class="ti-more"></i>عرض المستخدمين</a></li>
+            <li><a href="{{ route('dashboard.users.create') }}"><i class="ti-more"></i> اضافة مستخدم جديد</a></li>
           </ul>
         </li>
 

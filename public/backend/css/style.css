@@ -90,9 +90,10 @@ Waves
 @import url(../../assets/icons/weather-icons/css/weather-icons.min.css);
 @import url(../../assets/icons/iconsmind/style.css);
 @import url(../../assets/vendor_components/animate/animate.css);
+@import url(http://fonts.googleapis.com/earlyaccess/droidarabickufi.css);
 html {
   height: 100%;
-  font-size: 14px; }
+  font-size: 11px; }
 
 body {
   height: 100%; }
@@ -116,7 +117,7 @@ body {
   font-size: 1rem;
   font-style: normal;
   font-weight: 400;
-  font-family: "IBM Plex Sans", sans-serif;
+  font-family: 'Droid Arabic Kufi', serif;
   line-height: 1.5;
   background-color: #fbfbfb; }
 
@@ -786,7 +787,7 @@ hr {
   vertical-align: bottom; }
 
 /*******************
-Padding property 
+Padding property
 *******************/
 .p-0 {
   padding: 0px !important; }
@@ -4653,7 +4654,7 @@ Padding property
     padding-top: 100px !important;
     padding-bottom: 100px !important; } }
 /*******************
-Margin property 
+Margin property
 *******************/
 .m-0 {
   margin: 0px !important; }
@@ -8520,7 +8521,7 @@ Margin property
     margin-top: 100px !important;
     margin-bottom: 100px !important; } }
 /*******************
-Width property 
+Width property
 *******************/
 .w-0 {
   width: 0px; }
@@ -10899,7 +10900,7 @@ Width property
   .max-w-lg-auto {
     max-width: auto; } }
 /*******************
-Height property 
+Height property
 *******************/
 .h-0 {
   height: 0px !important; }

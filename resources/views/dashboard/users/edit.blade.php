@@ -67,7 +67,7 @@
                                         </div>
                                     </div>
                                     <div class="text-xs-right">
-                                        <input type="submit" class="btn btn-rounded btn-info mb-5" value=" حفظ المستخدم" />
+                                        <input type="submit" class="btn btn-rounded btn-info mb-5" value=" تعديل" />
                                     </div>
                                 </form>
                             </div>

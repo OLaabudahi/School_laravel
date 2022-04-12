@@ -74,6 +74,7 @@ class UserController extends Controller
         return redirect()->route('dashboard.users.index')->with($notification);
 
     }
+    //************delete user************//
     public function destroy($id)
     {
 
