@@ -2,6 +2,7 @@
 
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AdminController;
+use App\Http\Controllers\Dashboard\UserController;
 
 /*
 |--------------------------------------------------------------------------
@@ -28,3 +29,18 @@ Route::middleware([
     })->name('dashboard');
 });
 Route::get('admin/logout', [AdminController::class,'logout'])->name('admin.logout');
+
+// User Mangment Routes
+Route::group([
+    'prefix' => 'dashboard/users',
+    'as' => 'dashboard.users.',
+], function () {
+
+    Route::get('/index', [UserController::class, 'index'])->name('index');
+    Route::get('/create', [UserController::class, 'create'])->name('create');
+    Route::post('/store', [UserController::class, 'store'])->name('store');
+    Route::get('/edit/{id}', [UserController::class, 'edit'])->name('edit');
+    Route::put('/update/{id}', [UserController::class, 'update'])->name('update');
+    Route::get('/delete/{id}', [UserController::class, 'destroy'])->name('delete');
+
+});
