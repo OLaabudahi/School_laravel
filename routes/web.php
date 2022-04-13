@@ -60,3 +60,13 @@ Route::group([
     Route::put('/changePassword', [ProfileController::class, 'changePassword'])->name('changePassword');
 
 });
+// setups Mangment Routes
+Route::group([
+    'prefix' => 'dashboard/setups/classes',
+    'as' => 'dashboard.setups.classes',
+], function () {
+
+
+
+});
+

@@ -57,32 +57,21 @@ $route = Route::current()->getName();
             <li><a href="{{ route('dashboard.profile.password') }}"><i class="ti-more"></i>تغيير كلمة المرور</a></li>
           </ul>
         </li>
+        <li class="treeview @if($prefix == '/dashboard/setups/classes') active @endif">
+            <a href="#">
+              <i data-feather="mail"></i> <span>ادارة الاعدادات</span>
+              <span class="pull-right-container">
+                <i class="fa fa-angle-right pull-right"></i>
+              </span>
+            </a>
+            <ul class="treeview-menu">
+              <li><a href=""><i class="ti-more"></i> صفوف الطلاب</a></li>
 
-
-        <li class="header nav-small-cap">User Interface</li>
-
-        <li class="treeview">
-          <a href="#">
-            <i data-feather="grid"></i>
-            <span>Components</span>
-            <span class="pull-right-container">
-              <i class="fa fa-angle-right pull-right"></i>
-            </span>
-          </a>
-          <ul class="treeview-menu">
-            <li><a href=""><i class="ti-more"></i>Alerts</a></li>
-            <li><a href=""><i class="ti-more"></i>Badge</a></li>
-            <li><a href=""><i class="ti-more"></i>Buttons</a></li>
-            <li><a href=""><i class="ti-more"></i>Sliders</a></li>
-            <li><a href=""><i class="ti-more"></i>Dropdown</a></li>
-            <li><a href=""><i class="ti-more"></i>Modal</a></li>
-            <li><a href=""><i class="ti-more"></i>Nestable</a></li>
-            <li><a href=""><i class="ti-more"></i>Progress Bars</a></li>
-          </ul>
-        </li>
+            </ul>
+          </li>
 
 		<li>
-          <a href="auth_login.html">
+          <a href="{{ route('admin.logout') }}">
             <i data-feather="lock"></i>
 			<span>تسجيل الخروج</span>
           </a>
