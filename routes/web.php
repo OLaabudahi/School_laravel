@@ -3,6 +3,7 @@
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AdminController;
 use App\Http\Controllers\Dashboard\UserController;
+use App\Http\Controllers\Dashboard\ProfileController;
 
 /*
 |--------------------------------------------------------------------------
@@ -42,5 +43,20 @@ Route::group([
     Route::get('/edit/{id}', [UserController::class, 'edit'])->name('edit');
     Route::put('/update/{id}', [UserController::class, 'update'])->name('update');
     Route::get('/delete/{id}', [UserController::class, 'destroy'])->name('delete');
+
+});
+
+// Profile Mangment Routes
+Route::group([
+    'prefix' => 'dashboard/profile',
+    'as' => 'dashboard.profile.',
+], function () {
+
+    Route::get('/index', [ProfileController::class, 'index'])->name('index');
+    Route::get('/create', [ProfileController::class, 'create'])->name('create');
+    Route::get('/edit', [ProfileController::class, 'edit'])->name('edit');
+    Route::post('/store', [ProfileController::class, 'store'])->name('store');
+    Route::get('/password', [ProfileController::class, 'password'])->name('password');
+    Route::put('/changePassword', [ProfileController::class, 'changePassword'])->name('changePassword');
 
 });

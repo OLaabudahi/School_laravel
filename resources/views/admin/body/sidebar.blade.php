@@ -1,10 +1,16 @@
+@php
+$prefix = Request::route()->getPrefix();
+$route = Route::current()->getName();
+
+@endphp
+
 <aside class="main-sidebar">
     <!-- sidebar-->
     <section class="sidebar">
 
         <div class="user-profile">
 			<div class="ulogo">
-				 <a href="index.html">
+				 <a href="{{ route('dashboard') }}">
 				  <!-- logo for regular state and mobile devices -->
 					 <div class="d-flex align-items-center justify-content-center">
 						  <img src="{{ asset('backend/images/logo-dark.png') }}" alt="">
@@ -17,18 +23,18 @@
       <!-- sidebar menu-->
       <ul class="sidebar-menu" data-widget="tree">
 
-		<li class="active">
+		<li class="treeview @if($route == 'dashboard') active @endif" >
           <a href="{{ route('dashboard') }}">
             <i data-feather="pie-chart"></i>
 			<span><b>لوحة التحكم</b> </span>
           </a>
         </li>
 
-        <li class="treeview">
+        <li class="treeview @if($prefix == '/dashboard/users') active @endif">
           <a href="#">
             <i data-feather="message-circle"></i>
 
-            <span> <b>ادارة المستخدمين</b></span>
+            <span> ادارة المستخدمين</span>
             <span class="pull-right-container">
               <i class="fa fa-angle-right pull-right"></i>
             </span>
@@ -39,17 +45,16 @@
           </ul>
         </li>
 
-        <li class="treeview">
+        <li class="treeview @if($prefix == '/dashboard/profile') active @endif">
           <a href="#">
-            <i data-feather="mail"></i> <span>Mailbox</span>
+            <i data-feather="mail"></i> <span>ادارة الملف الشخصي</span>
             <span class="pull-right-container">
               <i class="fa fa-angle-right pull-right"></i>
             </span>
           </a>
           <ul class="treeview-menu">
-            <li><a href=""><i class="ti-more"></i>Inbox</a></li>
-            <li><a href=""><i class="ti-more"></i>Compose</a></li>
-            <li><a href=""><i class="ti-more"></i>Read</a></li>
+            <li><a href="{{ route('dashboard.profile.index') }}"><i class="ti-more"></i>ملفك الشخصي</a></li>
+            <li><a href="{{ route('dashboard.profile.password') }}"><i class="ti-more"></i>تغيير كلمة المرور</a></li>
           </ul>
         </li>
 
