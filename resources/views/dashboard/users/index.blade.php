@@ -37,29 +37,15 @@
                                                         @elseif($user->usertype == 2)
                                                             مستخدم عادي
                                                         @endif
-                                                    </td </td>
+                                                    </td>
                                                     <td>{{ $user->name }}</td>
                                                     <td>{{ $user->email }}</td>
                                                     <td>
-                                                        {{-- <div class="row">
-                                                            <div class="col-4"> --}}
-                                                                <a href="{{ route('dashboard.users.edit', $user->id) }}"
-                                                                    class="btn btn-info">تعديل</a>
-                                                                    <a  id="delete" href="{{ route('dashboard.users.delete', $user->id) }}"
-                                                                        class="btn btn-danger">حذف</a>
-                                                            {{-- </div>
-                                                            <div class="col-4">
-
-                                                                <form method="post" id="myform"
-                                                                    action="{{ route('dashboard.users.delete',$user->id) }}">
-                                                                    @csrf
-                                                                    @method('DELETE')
-                                                                    <input   type="button" class="btn btn-danger btn-block"
-                                                                        value="حذف" />
-                                                                </form>
-                                                            </div> --}}
-                                                        {{-- </div> --}}
-
+                                                        <a href="{{ route('dashboard.users.edit', $user->id) }}"
+                                                            class="btn btn-info">تعديل</a>
+                                                        <a id="delete"
+                                                            href="{{ route('dashboard.users.delete', $user->id) }}"
+                                                            class="btn btn-danger">حذف</a>
                                                     </td>
                                                 </tr>
                                             @endforeach

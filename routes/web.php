@@ -4,6 +4,8 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AdminController;
 use App\Http\Controllers\Dashboard\UserController;
 use App\Http\Controllers\Dashboard\ProfileController;
+use App\Http\Controllers\Dashboard\StudentClassController;
+
 
 /*
 |--------------------------------------------------------------------------
@@ -63,7 +65,7 @@ Route::group([
 // setups Mangment Routes
 Route::group([
     'prefix' => 'dashboard/setups/classes',
-    'as' => 'dashboard.setups.classes',
+    'as' => 'dashboard.setups.classes.',
 ], function () {
 
 
